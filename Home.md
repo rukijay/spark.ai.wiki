@@ -21,6 +21,21 @@ Application Intgration | PEA | (See below)
 </body>
 </html>
 
+## Front End
+The front end can be a Web Application hosted on a local environment —no need to be hosted online. The application will obtain the Decision Parameters from meta data and the game status and provide recommendations.
+
+The front end will be supported by PEA (Prompt Engineering Application) that will obtain the Decision Parameters from the player, refer to the Project list and the Mandatory Capabilities (PMC) (thats the meta data) and engineer the prompt for inference.
+
+We will also add a Degree of Randomness - as a backend/admin functionality that can influence the probability of the outcome to be either more optimistic or pessimistic.  This will provide the facilitator of the game with a point of leverage to influence Spark  the AI bots.
+
+
+
+## In-Context data for Prompt Engineering.
+This context data will be the training data that will pre-train the LLM to answer the question we will ask at the end. The training will facilitate moving the LLM's attention to the specific knowledge area that we are interested in.
+
+The first version we will produce will not have a fine-tuned model. We will “train” the model every time we use it with prompt engineering techniques. We will move into fine-tuning in the later phases.
+
+
 
 
 
